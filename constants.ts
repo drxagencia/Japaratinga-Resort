@@ -71,5 +71,5 @@ export const INITIAL_BOOKING_STATE = {
   checkOut: new Date(Date.now() + 86400000 * 3).toISOString().split('T')[0], // 3 days later
   adults: 2,
   children: 0,
-  destination: 'Laguna Paradise'
+  destination: 'Japaratinga Lounge'
 };
